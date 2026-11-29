@@ -1,0 +1,34 @@
+name: Feature
+description: A piece of work that adds or changes behaviour.
+title: "feat: "
+labels: ["type: feature"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What problem does this solve, or what does it let someone do?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: The change, in a few sentences. Name the files or modules if you know them.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: A checklist. The Issue is done when every box can be ticked.
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: What this Issue deliberately does not do.
